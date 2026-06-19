@@ -1,0 +1,14 @@
+.gamer-card {
+  background: #1a1a1a;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  width: 220px;
+  text-align: center;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
